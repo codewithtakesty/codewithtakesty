@@ -10,6 +10,10 @@
 
 <p align="center">
   <a href="https://www.joguino.site"><img src="https://img.shields.io/badge/Portfolio-joguino.site-0EA5E9?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.tiktok.com/@jobssssss_"><img src="https://img.shields.io/badge/TikTok-@jobssssss__-000000?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+  <a href="https://www.instagram.com/jobsgtrz/"><img src="https://img.shields.io/badge/Instagram-@jobsgtrz-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.facebook.com/profile.php?id=61594039899715"><img src="https://img.shields.io/badge/Facebook-Jobert_Inopiquez-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://discord.com/users/878597159312818177"><img src="https://img.shields.io/badge/Discord-Joguino-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
 </p>
 
 ## About Me
