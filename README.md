@@ -1,101 +1,71 @@
-<!-- HEADER BANNER -->
+<h1 align="center">Hi, I'm Jobert Inopiquez 👋</h1>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:38bdf8&height=200&section=header&text=Joguino&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Junior%20Full-Stack%20Developer%20%E2%80%A2%20Roblox%20Game%20Dev%20%E2%80%A2%203D%20Voxel%20Artist&descAlignY=62&descSize=15" width="100%" />
+  <strong>Junior Full-Stack Developer - Roblox Game Developer - 3D Voxel Artist</strong>
 </p>
 
-<!-- TYPING SUBTITLE -->
 <p align="center">
-  <a href="https://www.joguino.site"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=Junior+Full-Stack+Developer;Building+Responsive+Interfaces+%26+Real-Time+3D;Scripting+Multiplayer+Game+Systems+in+Luau;Crafting+Voxel+Worlds+%26+Assets+in+Blender" alt="Typing SVG" /></a>
+  I build responsive web interfaces with motion and real-time 3D, script multiplayer Roblox games in Luau, and model custom voxel worlds and assets in Blender.
 </p>
 
-<!-- PORTFOLIO BUTTON -->
 <p align="center">
-  <a href="https://www.joguino.site"><img src="https://img.shields.io/badge/Portfolio-joguino.site-38BDF8?style=for-the-badge&logo=vercel&logoColor=0f172a" alt="Portfolio - joguino.site" /></a>
+  <a href="https://www.joguino.site"><img src="https://img.shields.io/badge/Portfolio-joguino.site-0EA5E9?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 </p>
 
-<br/>
+## About Me
 
-<!-- ABOUT ME -->
-<h2 align="center">About Me</h2>
-<p align="center">
-  Junior Full-Stack Developer, Roblox Game Developer, and 3D Voxel Artist based in the Philippines.<br/>
-  I build responsive web interfaces with motion and real-time 3D, script multiplayer Roblox systems in Luau, and model voxel worlds in Blender.
-</p>
+- 🔭 Building responsive interfaces in React & TypeScript with GSAP motion and real-time 3D in Three.js
+- 🗄️ Working with PHP, SQL, MySQL, PostgreSQL, and REST APIs for relational schemas, queries, and reports
+- 🎮 Scripting Roblox games in Luau with multiplayer rounds, progression loops, and live admin panels
+- 🧊 Modeling voxel worlds, props, and game assets in Blender for Roblox and the web
+- 🌐 View my projects and portfolio at [joguino.site](https://www.joguino.site)
 
-<br/>
+## Technology Stack
 
-<!-- WHAT I WORK WITH -->
-<h2 align="center">What I Work With</h2>
+### Programming Languages
 
-<table align="center" width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">Frontend & Interfaces</h3>
-      <p align="center">
-        <sub>Responsive interfaces in React and TypeScript, with motion and real-time 3D in the browser.</sub>
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/HTML5-0f172a?style=for-the-badge&logo=html5&logoColor=E34F26" />
-        <img src="https://img.shields.io/badge/CSS3-0f172a?style=for-the-badge&logo=css3&logoColor=1572B6" />
-        <img src="https://img.shields.io/badge/JavaScript-0f172a?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-        <img src="https://img.shields.io/badge/React-0f172a?style=for-the-badge&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/TypeScript-0f172a?style=for-the-badge&logo=typescript&logoColor=3178C6" />
-        <img src="https://img.shields.io/badge/Tailwind_CSS-0f172a?style=for-the-badge&logo=tailwindcss&logoColor=38B2AC" />
-        <img src="https://img.shields.io/badge/Three.js-0f172a?style=for-the-badge&logo=threedotjs&logoColor=ffffff" />
-        <img src="https://img.shields.io/badge/GSAP-0f172a?style=for-the-badge&logo=greensock&logoColor=88CE02" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">Backend & Databases</h3>
-      <p align="center">
-        <sub>PHP and SQL from group projects: relational schemas, queries and reports.</sub>
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/PHP-0f172a?style=for-the-badge&logo=php&logoColor=777BB4" />
-        <img src="https://img.shields.io/badge/SQL-0f172a?style=for-the-badge&logo=databricks&logoColor=38BDF8" />
-        <img src="https://img.shields.io/badge/MySQL-0f172a?style=for-the-badge&logo=mysql&logoColor=4479A1" />
-        <img src="https://img.shields.io/badge/PostgreSQL-0f172a?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
-        <img src="https://img.shields.io/badge/REST_APIs-0f172a?style=for-the-badge&logo=swagger&logoColor=85EA2D" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">Roblox Game Development</h3>
-      <p align="center">
-        <sub>Roblox games scripted in Luau: multiplayer rounds, progression loops and live admin panels.</sub>
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Roblox_Studio-0f172a?style=for-the-badge&logo=robloxstudio&logoColor=00A2FF" />
-        <img src="https://img.shields.io/badge/Luau-0f172a?style=for-the-badge&logo=lua&logoColor=60A5FA" />
-        <img src="https://img.shields.io/badge/Multiplayer_PvP-0f172a?style=for-the-badge&logo=roblox&logoColor=38BDF8" />
-        <img src="https://img.shields.io/badge/Game_Systems-0f172a?style=for-the-badge&logo=gamepad&logoColor=ffffff" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">3D Modeling & Voxel Art</h3>
-      <p align="center">
-        <sub>Voxel worlds, props and game assets modeled in Blender, ready for Roblox and the web.</sub>
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Blender-0f172a?style=for-the-badge&logo=blender&logoColor=F5792A" />
-        <img src="https://img.shields.io/badge/Voxel_Art-0f172a?style=for-the-badge&logo=webgl&logoColor=38BDF8" />
-        <img src="https://img.shields.io/badge/3D_Modeling-0f172a?style=for-the-badge&logo=threedotjs&logoColor=ffffff" />
-        <img src="https://img.shields.io/badge/Roblox_Studio-0f172a?style=for-the-badge&logo=robloxstudio&logoColor=00A2FF" />
-      </p>
-    </td>
-  </tr>
-</table>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
+![Luau](https://img.shields.io/badge/Luau-2C2D72?style=flat-square&logo=lua&logoColor=white)
 
-<br/>
+### Frontend & Interfaces
 
-<!-- EVERYDAY TOOLS -->
-<h3 align="center">Everyday Tools</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vite,npm,vercel,postman,powershell&theme=dark" alt="Everyday Tools" />
-</p>
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=white)
 
-<!-- FOOTER WAVE -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:1e293b,100:0f172a&height=110&section=footer" width="100%" />
-</p>
+### Backend & Databases
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square)
+
+### Roblox Game Development
+
+![Roblox Studio](https://img.shields.io/badge/Roblox_Studio-00A2FF?style=flat-square&logo=robloxstudio&logoColor=white)
+![Luau](https://img.shields.io/badge/Luau-2C2D72?style=flat-square&logo=lua&logoColor=white)
+![Multiplayer PvP](https://img.shields.io/badge/Multiplayer_PvP-181717?style=flat-square&logo=roblox&logoColor=white)
+![Game Systems](https://img.shields.io/badge/Game_Systems-334155?style=flat-square)
+
+### 3D Modeling & Voxel Art
+
+![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white)
+![Voxel Art](https://img.shields.io/badge/Voxel_Art-0EA5E9?style=flat-square)
+![3D Modeling](https://img.shields.io/badge/3D_Modeling-1E293B?style=flat-square)
+
+### Everyday Tools
+
+![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white)
+![Browser DevTools](https://img.shields.io/badge/Browser_DevTools-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square)
