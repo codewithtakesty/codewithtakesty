@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Jobert Inopiquez 👋</h1>
+<h1 align="center">Hi, I'm Jobert Gutierrez Inopiquez 👋</h1>
 
 <p align="center">
   <strong>Junior Full-Stack Developer - Roblox Game Developer - 3D Voxel Artist</strong>
@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="https://www.joguino.site"><img src="https://img.shields.io/badge/Portfolio-joguino.site-0EA5E9?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:jobsgutierrez774@gmail.com"><img src="https://img.shields.io/badge/Gmail-jobsgutierrez774@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" /></a>
   <a href="https://www.tiktok.com/@jobssssss_"><img src="https://img.shields.io/badge/TikTok-@jobssssss__-000000?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok" /></a>
   <a href="https://www.instagram.com/jobsgtrz/"><img src="https://img.shields.io/badge/Instagram-@jobsgtrz-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://www.facebook.com/profile.php?id=61594039899715"><img src="https://img.shields.io/badge/Facebook-Jobert_Inopiquez-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" /></a>
@@ -23,6 +24,7 @@
 - 🎮 Scripting Roblox games in Luau with multiplayer rounds, progression loops, and live admin panels
 - 🧊 Modeling voxel worlds, props, and game assets in Blender for Roblox and the web
 - 🌐 View my projects and portfolio at [joguino.site](https://www.joguino.site)
+- 📫 Reach me at [jobsgutierrez774@gmail.com](mailto:jobsgutierrez774@gmail.com)
 
 ## Technology Stack
 
