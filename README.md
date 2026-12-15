@@ -5,28 +5,12 @@
 
 <!-- ANIMATED TYPING SUBTITLE -->
 <p align="center">
-  <a href="https://www.joguino.site">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+Responsive+Interfaces+%26+Real-Time+3D;Scripting+Multiplayer+Game+Systems+in+Luau;Crafting+Voxel+Worlds+%26+Assets+in+Blender;Shipping+Full-Stack+Web+Apps+%26+Roblox+Simulators;Explore+my+3D+Portfolio+%E2%86%92+joguino.site" alt="Typing SVG" />
-  </a>
+  <a href="https://www.joguino.site"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+Responsive+Interfaces+%26+Real-Time+3D;Scripting+Multiplayer+Game+Systems+in+Luau;Crafting+Voxel+Worlds+%26+Assets+in+Blender;Shipping+Full-Stack+Web+Apps+%26+Roblox+Simulators;Explore+my+3D+Portfolio+%E2%86%92+joguino.site" alt="Typing SVG" /></a>
 </p>
 
-<!-- LIVE COUNTERS & SOCIALS -->
+<!-- PORTFOLIO CTA -->
 <p align="center">
-  <a href="https://www.joguino.site">
-    <img src="https://img.shields.io/badge/Portfolio-joguino.site-38BDF8?style=for-the-badge&logo=vercel&logoColor=0f172a" alt="Portfolio" />
-  </a>
-  <a href="https://instagram.com/gottaluvjobs">
-    <img src="https://img.shields.io/badge/Instagram-@gottaluvjobs-0f172a?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
-  </a>
-  <a href="https://www.roblox.com/">
-    <img src="https://img.shields.io/badge/Roblox-Game_Dev-0f172a?style=for-the-badge&logo=roblox&logoColor=ffffff" alt="Roblox" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=codewithtakesty&label=PROFILE+VIEWS&color=0f172a&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/codewithtakesty?label=Followers&style=for-the-badge&color=0f172a&logo=github&logoColor=38bdf8" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/codewithtakesty?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=0f172a&logo=github&logoColor=fbbf24" alt="Stars" />
+  <a href="https://www.joguino.site"><img src="https://img.shields.io/badge/Portfolio-joguino.site-38BDF8?style=for-the-badge&logo=vercel&logoColor=0f172a" alt="Portfolio - joguino.site" /></a>
 </p>
 
 <br/>
@@ -47,19 +31,9 @@ const joguino = {
     games: "Multiplayer rounds, progression loops & live admin panels in Roblox Luau",
     art: "Custom voxel worlds, props & game assets modeled in Blender"
   },
-  portfolio: "[https://www.joguino.site](https://www.joguino.site)"
+  portfolio: "joguino.site"
 };
 ```
-
-<br/>
-
-<!-- GITHUB TROPHIES -->
-<h2 align="center">🏆 GitHub Trophies</h2>
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=codewithtakesty&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" width="100%" alt="GitHub Trophies" />
-  </a>
-</p>
 
 <br/>
 
@@ -134,100 +108,6 @@ const joguino = {
 <h3 align="center">🛠️ Everyday Tools</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,vite,npm,vercel,postman,powershell,blender,figma&theme=dark" alt="Everyday Tools" />
-</p>
-
-<br/>
-
-<!-- FEATURED PROJECTS -->
-<h2 align="center">🚀 Featured Projects</h2>
-
-<table align="center" width="100%">
-  <thead>
-    <tr>
-      <th>Project</th>
-      <th>Category</th>
-      <th>Description</th>
-      <th>Core Stack</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b><a href="https://www.joguino.site">joguino.site</a></b></td>
-      <td>3D Web Portfolio</td>
-      <td>Interactive portfolio with smooth GSAP scroll motion & custom Blender 3D models</td>
-      <td><code>Next.js</code> <code>TS</code> <code>Three.js</code> <code>GSAP</code></td>
-    </tr>
-    <tr>
-      <td><b>QuickStay</b></td>
-      <td>Full-Stack Web App</td>
-      <td>Computerized hotel reservation & booking management system with relational DB</td>
-      <td><code>React</code> <code>TS</code> <code>Node</code> <code>MySQL</code></td>
-    </tr>
-    <tr>
-      <td><b>Mine Fossils</b></td>
-      <td>Roblox Game</td>
-      <td>Solo-developed Roblox simulator with custom gamepasses & progression loop</td>
-      <td><code>Roblox Studio</code> <code>Luau</code> <code>Blender</code></td>
-    </tr>
-    <tr>
-      <td><b>Autonomous Kiosk Robot</b></td>
-      <td>IoT / Robotics</td>
-      <td>ESP32 line-following & ultrasonic obstacle-avoiding robot with web controller</td>
-      <td><code>ESP32</code> <code>C++</code> <code>HTML/JS</code></td>
-    </tr>
-  </tbody>
-</table>
-
-<br/>
-
-<!-- CONTRIBUTION SNAKE (Runs automatically once Part 2 workflow is added) -->
-<h2 align="center">🐍 Contribution Snake</h2>
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codewithtakesty/codewithtakesty/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/codewithtakesty/codewithtakesty/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/codewithtakesty/codewithtakesty/output/github-contribution-grid-snake-dark.svg" width="100%" />
-  </picture>
-</p>
-
-<br/>
-
-<!-- COMPLETE GITHUB CONTRIBUTIONS & ANALYTICS DASHBOARD -->
-<h2 align="center">📊 GitHub Contributions & Analytics</h2>
-
-<!-- Profile Summary Details (Contributions over time) -->
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=codewithtakesty&theme=tokyonight" width="100%" alt="Profile Details" />
-</p>
-
-<!-- Core Stats & Top Languages -->
-<p align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=codewithtakesty&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&include_all_commits=true&count_private=true" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codewithtakesty&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" />
-</p>
-
-<!-- Productive Time (PH Time UTC+8) & Repos per Language -->
-<p align="center">
-  <img height="175em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=codewithtakesty&theme=tokyonight&utcOffset=8" />
-  <img height="175em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=codewithtakesty&theme=tokyonight" />
-</p>
-
-<!-- Streak Stats -->
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=codewithtakesty&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak" />
-</p>
-
-<!-- Full-Width Contribution Activity Graph -->
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=codewithtakesty&bg_color=0d1117&color=94a3b8&line=38bdf8&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity Graph" />
-</p>
-
-<br/>
-
-<!-- RANDOM DEV QUOTE -->
-<h3 align="center">💭 Random Dev Quote</h3>
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
 </p>
 
 <!-- ANIMATED FOOTER WAVE -->
